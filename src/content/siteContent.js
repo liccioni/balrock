@@ -42,13 +42,7 @@ export const images = [
   },
 ];
 
-export const upcomingShows = [
-  {
-    date: "2026-05-29",
-    location: "Barcelona, España",
-    venue: "Hangar 05",
-  },
-];
+export const upcomingShows = [];
 
 export const videos = [
   {

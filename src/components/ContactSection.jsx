@@ -70,6 +70,51 @@ export default function ContactSection() {
         style={{ y: panelY }}
       >
         <p className="text-[0.68rem] font-semibold uppercase tracking-[0.34em] text-[#8b0000]">
+          Buscamos vocalista
+        </p>
+        <h3 className="band-heading mt-3 text-3xl sm:text-4xl">
+          ¿Eres la voz que nos falta?
+        </h3>
+        <p className="band-copy mx-auto mt-3 max-w-xl text-sm sm:text-base">
+          Buscamos vocalista, mujer u hombre, en Barcelona. Si te encaja, escríbenos
+          por mensaje directo en Instagram o en cualquiera de nuestras redes, o a{" "}
+          <a href="mailto:balrockoficial@gmail.com" className="underline">
+            balrockoficial@gmail.com
+          </a>
+          .
+        </p>
+        <div className="mt-8 flex flex-wrap justify-center gap-3">
+          <a
+            href="https://www.instagram.com/balrockoficial/"
+            target="_blank"
+            rel="noreferrer"
+            className="concert-link inline-flex text-sm font-semibold uppercase tracking-[0.24em]"
+          >
+            Instagram
+          </a>
+          <a
+            href="https://www.facebook.com/balrockband"
+            target="_blank"
+            rel="noreferrer"
+            className="concert-link inline-flex text-sm font-semibold uppercase tracking-[0.24em]"
+          >
+            Facebook
+          </a>
+          <a
+            href="https://www.youtube.com/@balrockoficial"
+            target="_blank"
+            rel="noreferrer"
+            className="concert-link inline-flex text-sm font-semibold uppercase tracking-[0.24em]"
+          >
+            YouTube
+          </a>
+        </div>
+      </motion.div>
+      <motion.div
+        className="contact-booking-panel vinyl-card mt-6 border border-white/10 px-5 py-6 text-center sm:px-6"
+        style={{ y: panelY }}
+      >
+        <p className="text-[0.68rem] font-semibold uppercase tracking-[0.34em] text-[#8b0000]">
           Contratación
         </p>
         <h3 className="band-heading mt-3 text-3xl sm:text-4xl">

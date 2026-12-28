@@ -80,7 +80,7 @@ export default function ConcertsSection({ shows }) {
           </ul>
         ) : (
           <p className="px-4 py-4 text-base text-[#c2bab2] sm:px-5">
-            Aún no hay fecha cerrada. Vuelve pronto.
+            Próximas fechas muy pronto. Estamos preparando la vuelta a los escenarios.
           </p>
         )}
       </motion.div>
