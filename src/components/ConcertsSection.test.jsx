@@ -7,7 +7,7 @@ describe("ConcertsSection", () => {
     render(<ConcertsSection shows={[]} />);
 
     expect(
-      screen.getByText("Aún no hay fecha cerrada. Vuelve pronto."),
+      screen.getByText("Próximas fechas muy pronto. Estamos preparando la vuelta a los escenarios."),
     ).toBeVisible();
   });
 
