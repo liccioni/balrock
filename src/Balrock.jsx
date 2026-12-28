@@ -1,4 +1,4 @@
-import { FaFacebook, FaInstagram, FaSoundcloud, FaYoutube } from "react-icons/fa";
+import { FaBandcamp, FaFacebook, FaInstagram, FaSoundcloud, FaYoutube } from "react-icons/fa";
 import "./Balrock.css";
 import ConcertsSection from "./components/ConcertsSection";
 import ContactSection from "./components/ContactSection";
@@ -105,6 +105,13 @@ export default function BalrockPage() {
                 className={socialLinkClassName}
               >
                 <FaFacebook />
+              </a>
+              <a
+                href="https://balrockoficial.bandcamp.com/"
+                aria-label="Bandcamp de Balrock"
+                className={socialLinkClassName}
+              >
+                <FaBandcamp />
               </a>
             </nav>
             <p className="mt-8 text-sm uppercase tracking-[0.18em] text-[#7d746b]">
